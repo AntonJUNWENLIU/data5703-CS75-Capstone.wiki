@@ -35,4 +35,10 @@ Cell segmentation is crucial because it allows scientists to quantify and analyz
 ***Main Gain***
 Highlights the significance of cell segmentation in enabling scientists to analyze various biological features, such as cell count, type, division, and shape. These analyses are crucial for applications in drug discovery, diagnostics, and other important fields of biology, pharmacology, and personalized medicine
 
-## Literature 5 - Cloud Server: [Link to literature 5](https://help.aliyun.com/zh/ecs/use-cases/build-a-website/)
+## Cloud Server (Alibaba Cloud): [Link to More Information](https://help.aliyun.com/zh/ecs/use-cases/build-a-website/)
+Alibaba Cloud provides complete site construction steps from preparing servers, configuring security group rules, deploying websites to purchasing domain names, which is suitable for different types of websites.
+
+## CLoud Server (AWS)
+[How to use for free](https://zhuanlan.zhihu.com/p/589531053)
+[Getting started with AWS tutorials and how-to guides](https://aws.amazon.com/cn/getting-started/)
+[Build a server using Amazon Cloud (detailed tutorial, with pictures)](https://clarmy.net/2022/03/01/how-to-build-web-on-aws-for-yourself/)
