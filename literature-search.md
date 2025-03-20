@@ -31,5 +31,8 @@ arxiv.org
 ## Literature 4 - cells: [Link to literature 4](https://visikol.com/blog/2024/01/16/insights-of-cell-segmentation-in-cell-painting-image-analysis/)
 ***Reason***
 Cell segmentation is crucial because it allows scientists to quantify and analyze individual cells within complex biological samples, enabling precise measurements of cell count, morphology, type, and division patterns. This is particularly important in drug discovery and diagnostics, where understanding cellular responses to treatments can identify disease markers, evaluate drug efficacy, and detect abnormalities in conditions such as cancer, infections, and autoimmune disorders. By improving segmentation accuracy, researchers can extract more reliable and reproducible data, leading to better-informed medical decisions and advancements in personalized medicine.
+
 ***Main Gain***
 Highlights the significance of cell segmentation in enabling scientists to analyze various biological features, such as cell count, type, division, and shape. These analyses are crucial for applications in drug discovery, diagnostics, and other important fields of biology, pharmacology, and personalized medicine
+
+## Literature 5 - Cloud Server: [Link to literature 5](https://help.aliyun.com/zh/ecs/use-cases/build-a-website/)
