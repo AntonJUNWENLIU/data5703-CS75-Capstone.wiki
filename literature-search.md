@@ -45,3 +45,4 @@ Alibaba Cloud provides complete site construction steps from preparing servers, 
 [Getting started with AWS tutorials and how-to guides](https://aws.amazon.com/cn/getting-started/)
 
 [Build a server using Amazon Cloud (detailed tutorial, with pictures)](https://clarmy.net/2022/03/01/how-to-build-web-on-aws-for-yourself/)
+https://unisyd-my.sharepoint.com/personal/james_burchfield_sydney_edu_au/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjames%5Fburchfield%5Fsydney%5Fedu%5Fau%2FDocuments%2FCellSegDev&ct=1743648240226&or=OWA%2DNT%2DMail&ga=1
